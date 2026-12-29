@@ -1,0 +1,13 @@
+{
+  "key.category.fastplace.main": "Fast Place",
+  "key.fastplace.menu": "Меню скорости",
+  "key.fastplace.toggle": "Вкл/выкл быструю установку",
+  "screen.fastplace.title": "Скорость установки блоков",
+  "message.fastplace.on": "Быстрая установка: ВКЛ (скорость %s)",
+  "message.fastplace.off": "Быстрая установка: ВЫКЛ",
+  "screen.fastplace.speed.0": "0 — самая быстрая (20 бл/с)",
+  "screen.fastplace.speed.1": "1 — очень быстрая (13 бл/с)",
+  "screen.fastplace.speed.2": "2 — быстрая (10 бл/с)",
+  "screen.fastplace.speed.3": "3 — чуть быстрее (7 бл/с)",
+  "screen.fastplace.speed.4": "4 — обычная (5 бл/с)"
+}

@@ -1,0 +1,13 @@
+{
+  "key.category.fastplace.main": "Fast Place",
+  "key.fastplace.menu": "Speed menu",
+  "key.fastplace.toggle": "Toggle fast placement",
+  "screen.fastplace.title": "Block placement speed",
+  "message.fastplace.on": "Fast placement: ON (speed %s)",
+  "message.fastplace.off": "Fast placement: OFF",
+  "screen.fastplace.speed.0": "0 - fastest (20/s)",
+  "screen.fastplace.speed.1": "1 - very fast (13/s)",
+  "screen.fastplace.speed.2": "2 - fast (10/s)",
+  "screen.fastplace.speed.3": "3 - slightly faster (7/s)",
+  "screen.fastplace.speed.4": "4 - vanilla (5/s)"
+}
